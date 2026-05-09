@@ -64,3 +64,9 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 - Grelha paginável com tipos de célula (texto, número, boolean, JSON).
 - Preparação de `SELECT` para grelha editável quando aplicável.
 - Modais CRUD auxiliares (`tableCrud`).
+
+### Estado, API e fluxos auxiliares
+
+- Cliente HTTP em `services/api` com tipos alinhados ao backend.
+- Estado do workspace (tabs, limites, tema) em `state/` + hooks dedicados.
+- Ligações, importação CSV → Postgres, importação de ficheiros `.sql`, host de modais do workspace.
