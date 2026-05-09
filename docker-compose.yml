@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: dockgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./infra/postgres/init:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d dockgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  dockgres:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      HOST: 0.0.0.0
+      PORT: 3001
+      NODE_ENV: development
+      DOCKER_SOCKET_PATH: /var/run/docker.sock
+      PGHOST: postgres
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: postgres
+      PGDATABASE: dockgres
+    ports:
+      - "3001:3001"
+      - "5173:5173"
+    volumes:
+      - .:/workspace
+      - /workspace/apps/backend/node_modules
+      - /workspace/apps/frontend/node_modules
+      - /var/run/docker.sock:/var/run/docker.sock
+    command: ["sh", "/workspace/scripts/start-dev.sh"]
+
+volumes:
+  postgres_data:
