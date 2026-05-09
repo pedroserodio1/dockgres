@@ -16,3 +16,5 @@ docker compose up --build
 - **dockgres**: imagem definida no `Dockerfile`; expõe API na porta **3001** e o frontend Vite na **5173**. Variáveis em `docker-compose.yml` apontam para o serviço `postgres`.
 
 Ficheiros relevantes: `Dockerfile`, `.dockerignore`, `docker-compose.yml`, `docker-compose.example.yml`.
+
+- **Infra e scripts:** SQL de init em `infra/postgres/init/`; arranque local em `scripts/` (usado pelo compose).
