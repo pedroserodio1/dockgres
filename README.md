@@ -18,3 +18,18 @@ docker compose up --build
 Ficheiros relevantes: `Dockerfile`, `.dockerignore`, `docker-compose.yml`, `docker-compose.example.yml`.
 
 - **Infra e scripts:** SQL de init em `infra/postgres/init/`; arranque local em `scripts/` (usado pelo compose).
+
+## Backend
+
+Código em `apps/backend/` (Fastify, SQLite local para estado da UI, integração Docker/`pg` para Postgres).
+
+```bash
+cd apps/backend
+cp .env.example .env   # ajustar caminhos/credenciais
+npm install
+npm run dev
+```
+
+Por defeito a API escuta em **http://localhost:3001** (`PORT` no `.env`). Testes: `npm test`; build produção: `npm run build` → `npm start`.
+
+Variáveis principais: ver `apps/backend/.env.example` (timeouts, limites de body, caminho `SQLITE_PATH`, socket Docker em Windows, etc.).
