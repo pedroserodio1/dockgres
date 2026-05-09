@@ -45,3 +45,9 @@ npm run dev
 ```
 
 Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em `:3001`. Testes: `npm test`; lint: `npm run lint`; build: `npm run build`.
+
+### Interface (workspace)
+
+- Painéis redimensionáveis (sidebar | editor | resultados) com handles de arrasto.
+- Drawers laterais: histórico de queries, snippets SQL e queries favoritas.
+- Barra de separadores de tabs do workspace (ordenar, renomear, fechar).
