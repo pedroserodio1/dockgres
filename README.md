@@ -53,3 +53,8 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 - Barra de separadores de tabs do workspace (ordenar, renomear, fechar).
 
 - **Sidebar:** ligações guardadas, cabeçalho com refresh, árvore de schemas/tabelas (metadados vindos da API).
+
+### Editor SQL
+
+- Painel com **Monaco Editor** e toolbar (executar, formatação básica, atalhos).
+- **Completion** para keywords PostgreSQL e rotinas auxiliares de contexto.
