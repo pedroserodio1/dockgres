@@ -1,0 +1,78 @@
+# --- Dependências ---
+node_modules/
+
+# --- Build & bundles ---
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+*.tsbuildinfo
+
+# --- Ambiente e segredos (nunca commitar valores reais) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.*.example
+*.pem
+*.p12
+id_rsa
+id_ed25519
+*.key
+!*.pub
+
+# --- Cursor / agentes locais ---
+.cursor/
+
+# --- Dados locais da app (SQLite por defeito em apps/backend) ---
+apps/backend/data/
+
+# --- Logs & relatórios de teste ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+coverage/
+.nyc_output/
+*.lcov
+playwright-report/
+test-results/
+
+# --- Cache & temporários ---
+.cache/
+.parcel-cache/
+.turbo/
+.temp/
+tmp/
+*.tmp
+*.local
+
+# --- Sistema operativo ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# --- IDE (partilhar só lista de extensões opcional) ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# --- Editor / swap ---
+*.swp
+*.swo
+*~
+
+# --- Windows crash dumps ---
+*.stackdump
+
+docs/
+
+prompts/
+
+tasks/
