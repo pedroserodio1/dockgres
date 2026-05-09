@@ -58,3 +58,9 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 
 - Painel com **Monaco Editor** e toolbar (executar, formatação básica, atalhos).
 - **Completion** para keywords PostgreSQL e rotinas auxiliares de contexto.
+
+### Resultados e edição
+
+- Grelha paginável com tipos de célula (texto, número, boolean, JSON).
+- Preparação de `SELECT` para grelha editável quando aplicável.
+- Modais CRUD auxiliares (`tableCrud`).
