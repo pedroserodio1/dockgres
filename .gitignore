@@ -71,6 +71,9 @@ Desktop.ini
 # --- Windows crash dumps ---
 *.stackdump
 
+# --- Backup local durante commits sintéticos ---
+**/*.fullbak
+
 docs/
 
 prompts/

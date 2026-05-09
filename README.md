@@ -33,3 +33,15 @@ npm run dev
 Por defeito a API escuta em **http://localhost:3001** (`PORT` no `.env`). Testes: `npm test`; build produção: `npm run build` → `npm start`.
 
 Variáveis principais: ver `apps/backend/.env.example` (timeouts, limites de body, caminho `SQLITE_PATH`, socket Docker em Windows, etc.).
+
+## Frontend
+
+SPA em React + Vite + TypeScript em `apps/frontend/`.
+
+```bash
+cd apps/frontend
+npm install
+npm run dev
+```
+
+Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em `:3001`. Testes: `npm test`; lint: `npm run lint`; build: `npm run build`.
