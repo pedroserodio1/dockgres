@@ -51,3 +51,5 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 - Painéis redimensionáveis (sidebar | editor | resultados) com handles de arrasto.
 - Drawers laterais: histórico de queries, snippets SQL e queries favoritas.
 - Barra de separadores de tabs do workspace (ordenar, renomear, fechar).
+
+- **Sidebar:** ligações guardadas, cabeçalho com refresh, árvore de schemas/tabelas (metadados vindos da API).
