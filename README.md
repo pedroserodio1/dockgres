@@ -76,3 +76,7 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 - Entrada em `App.tsx`: orquestra **AppShell**, workspace (sidebar + editor + resultados), modais e integração com o backend.
 - Páginas auxiliares: **Health** (`/health`) e **Definições** (`/settings`) para diagnóstico e preferências.
 - Tema claro/escuro via `theme/themeProvider` e tokens CSS.
+
+### Exemplos
+
+- `teste.sql` na raiz — query simples para validar ligação ao Postgres de exemplo.
