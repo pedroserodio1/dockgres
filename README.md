@@ -70,3 +70,9 @@ Por defeito o Vite serve em **http://localhost:5173** e faz proxy para a API em 
 - Cliente HTTP em `services/api` com tipos alinhados ao backend.
 - Estado do workspace (tabs, limites, tema) em `state/` + hooks dedicados.
 - Ligações, importação CSV → Postgres, importação de ficheiros `.sql`, host de modais do workspace.
+
+### Aplicação
+
+- Entrada em `App.tsx`: orquestra **AppShell**, workspace (sidebar + editor + resultados), modais e integração com o backend.
+- Páginas auxiliares: **Health** (`/health`) e **Definições** (`/settings`) para diagnóstico e preferências.
+- Tema claro/escuro via `theme/themeProvider` e tokens CSS.
