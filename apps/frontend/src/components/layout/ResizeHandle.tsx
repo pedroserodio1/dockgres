@@ -15,6 +15,7 @@ export function ResizeHandle(props: ResizeHandleProps) {
       role="separator"
       aria-orientation={props.direction === "horizontal" ? "vertical" : "horizontal"}
       aria-label={props.label}
+      title={props.label}
       tabIndex={0}
       className={cn(
         "group relative z-20 shrink-0 bg-[var(--color-border-subtle)] transition-colors duration-[var(--duration-fast)] ease-[var(--ease-standard)]",
